@@ -47,3 +47,33 @@ ol {
 li + li {
     margin-top: 0.5rem;
 }
+
+.auth-form {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.auth-form label {
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+.auth-form input,
+.auth-form button {
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #91a99e;
+    border-radius: 0.45rem;
+    font: inherit;
+}
+
+.auth-form button {
+    justify-self: start;
+    margin-top: 0.75rem;
+    background: #245948;
+    color: #fff;
+    cursor: pointer;
+}
+
+.auth-form [role="status"] {
+    margin: 0;
+}

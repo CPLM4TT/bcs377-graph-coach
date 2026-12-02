@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | Graph Coach</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/login.js" defer></script>
+</head>
+<body>
+<main>
+    <header>
+        <p><a href="/">Graph Coach</a></p>
+        <h1>Sign in</h1>
+    </header>
+
+    <section aria-label="Sign in">
+        <form id="login-form" class="auth-form" method="post" action="/api/login">
+            <label for="username">Username</label>
+            <input id="username" name="username" maxlength="24" autocomplete="username" required>
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" maxlength="128"
+                   autocomplete="current-password" required>
+
+            <button type="submit">Sign in</button>
+            <p id="login-message" role="status"></p>
+        </form>
+        <p>New to Graph Coach? <a href="/signup.html">Create an account</a>.</p>
+    </section>
+</main>
+</body>
+</html>

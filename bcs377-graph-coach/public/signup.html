@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up | Graph Coach</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/signup.js" defer></script>
+</head>
+<body>
+<main>
+    <header>
+        <p><a href="/">Graph Coach</a></p>
+        <h1>Create your account</h1>
+    </header>
+
+    <section aria-label="Sign up">
+        <form id="signup-form" class="auth-form" method="post" action="/api/signup">
+            <label for="username">Username</label>
+            <input id="username" name="username" autocomplete="username"
+                   pattern="[A-Za-z0-9_]{3,24}" required>
+            <small>Use 3–24 letters, numbers, or underscores.</small>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" maxlength="254"
+                   autocomplete="email" required>
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" minlength="12"
+                   maxlength="128" autocomplete="new-password" required>
+            <small>Use at least 12 characters.</small>
+
+            <button type="submit">Create account</button>
+            <p id="signup-message" role="status"></p>
+        </form>
+        <p>Already have an account? <a href="/login.html">Sign in</a>.</p>
+    </section>
+</main>
+</body>
+</html>
