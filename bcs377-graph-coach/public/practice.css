@@ -1,0 +1,89 @@
+.practice {
+    max-width: 56rem;
+}
+
+.practice-header,
+.practice-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.practice-header {
+    justify-content: space-between;
+    margin-bottom: 1.25rem;
+}
+
+.practice section + section {
+    margin-top: 1rem;
+}
+
+.practice-controls,
+.practice-tables {
+    margin-top: 0.75rem;
+}
+
+.practice-controls button,
+.practice-controls select {
+    font: inherit;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #91a99e;
+    border-radius: 0.45rem;
+}
+
+.practice .practice-controls button {
+    margin: 0;
+    cursor: pointer;
+}
+
+.practice [hidden] {
+    display: none;
+}
+
+.practice-tables {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1rem;
+}
+
+.practice table {
+    width: 100%;
+    border-collapse: collapse;
+    align-self: start;
+    font-variant-numeric: tabular-nums;
+}
+
+.practice caption {
+    text-align: left;
+    font-weight: 700;
+}
+
+.practice th,
+.practice td {
+    border-bottom: 1px solid #d8e4dc;
+    text-align: left;
+    padding: 0.35rem 0.5rem;
+}
+
+.practice fieldset {
+    display: grid;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid #d8e4dc;
+    border-radius: 0.45rem;
+}
+
+.practice .answer-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.practice .answer-row label {
+    margin: 0;
+}
+
+.practice input[type="number"] {
+    width: 6rem;
+}

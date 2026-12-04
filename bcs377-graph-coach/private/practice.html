@@ -5,23 +5,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practice | Graph Coach</title>
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/practice.css">
     <script src="/logout.js" defer></script>
+    <script type="module" src="/practice.js"></script>
 </head>
 <body>
-<main>
-    <header>
-        <p><a href="/">Graph Coach</a></p>
-        <h1>Practice dashboard</h1>
-    </header>
-
-    <section aria-label="Dijkstra practice">
-        <h2>Dijkstra’s algorithm</h2>
-        <p>The step-by-step exercise will appear here.</p>
-
+<main class="practice">
+    <header class="practice-header">
+        <div>
+            <a href="/">Graph Coach</a>
+            <h1>Dijkstra practice</h1>
+        </div>
         <form id="logout-form" class="auth-form" method="post" action="/api/logout">
             <button type="submit">Sign out</button>
             <p id="logout-message" role="status"></p>
         </form>
+    </header>
+
+    <section aria-labelledby="exercise-heading">
+        <h2 id="exercise-heading">Choose a graph</h2>
+        <div class="practice-controls">
+            <label for="graph">Exercise</label>
+            <select id="graph" disabled></select>
+            <button id="restart" type="button" disabled>Restart</button>
+        </div>
+        <p id="graph-source"></p>
+        <div class="practice-tables">
+            <table>
+                <caption>Undirected edges</caption>
+                <thead><tr><th scope="col">Edge</th><th scope="col">Weight</th></tr></thead>
+                <tbody id="edges"></tbody>
+            </table>
+            <table>
+                <caption>Tentative distances</caption>
+                <thead><tr><th scope="col">Vertex</th><th scope="col">Distance</th><th scope="col">Status</th></tr></thead>
+                <tbody id="distances"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section aria-labelledby="step-heading">
+        <h2 id="step-heading" tabindex="-1">Loading exercise</h2>
+        <p id="step-instructions"></p>
+        <form id="answer-form" class="auth-form" hidden>
+            <fieldset id="answers"></fieldset>
+            <div class="practice-controls">
+                <button id="check-answer" type="submit">Check answer</button>
+                <button id="get-hint" type="button" disabled>Get a hint</button>
+            </div>
+        </form>
+        <p id="practice-feedback" role="status"></p>
+        <p id="hint-message" role="status"></p>
     </section>
 </main>
 </body>

@@ -150,6 +150,8 @@ app.post("/api/logout", requireJson, async (request, response) => {
     }
 });
 
+app.use("/api/practice", require("./practice-routes"));
+
 app.get("/practice", (request, response) => {
     response.set("Cache-Control", "no-store");
 
